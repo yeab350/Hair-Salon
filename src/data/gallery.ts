@@ -43,7 +43,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: 'gal-003',
-    src: 'https://images.unsplash.com/photo-1588514912908-1616781260ec?auto=format&fit=crop&w=800&q=80',
+    src: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80',
     alt: 'Elegant bridal updo with accessories',
     altAm: 'ያሸበረቀ የሙሽሪት የላይ ፀጉር ስታይሊንግ',
     category: 'bridal',

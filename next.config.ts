@@ -4,9 +4,12 @@ import createNextIntlPlugin from 'next-intl/plugin'
 const withNextIntl = createNextIntlPlugin('./src/lib/i18n.ts')
 
 const nextConfig: NextConfig = {
-  webpack: (config) => {
-    config.cache = false
-    return config
+  outputFileTracingRoot: __dirname,
+  turbopack: {
+    root: __dirname,
+  },
+  experimental: {
+    optimizePackageImports: ['lucide-react', 'date-fns', 'framer-motion'],
   },
   images: {
     remotePatterns: [

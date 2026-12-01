@@ -195,7 +195,7 @@ export const services: Service[] = [
     price: 3500,
     priceNote: { en: 'Includes trial session', am: 'ሙከራ ክፍለ ጊዜ ያካትታል' },
     duration: 240,
-    image: 'https://images.unsplash.com/photo-1588514912908-1616781260ec?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80',
     stylistIds: ['sty-001', 'sty-002'],
     featured: true,
   },

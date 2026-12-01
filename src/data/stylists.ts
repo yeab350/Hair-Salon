@@ -56,10 +56,9 @@ export const stylists: Stylist[] = [
     },
     daysOff: [],
     portfolio: [
-      '/images/portfolio/hiwot-1.jpg',
-      '/images/portfolio/hiwot-2.jpg',
-      '/images/portfolio/hiwot-3.jpg',
-      '/images/portfolio/hiwot-4.jpg',
+      'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1584297091622-af8e5bd80b13?auto=format&fit=crop&w=600&q=80',
     ],
     instagram: '@hiwot.braids',
     featured: true,
@@ -182,7 +181,7 @@ export const stylists: Stylist[] = [
     },
     daysOff: [],
     portfolio: [
-      '/images/portfolio/bethlehem-1.jpg',
+      'https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=600&q=80',
     ],
     featured: false,
   },
