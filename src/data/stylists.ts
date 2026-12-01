@@ -56,9 +56,9 @@ export const stylists: Stylist[] = [
     },
     daysOff: [],
     portfolio: [
-      'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=600&q=80',
-      'https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=80',
-      'https://images.unsplash.com/photo-1584297091622-af8e5bd80b13?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1780514153358-f501ce9251b7?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1763048208932-cbe149724374?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1646492856943-cede40951410?auto=format&fit=crop&w=600&q=80',
     ],
     instagram: '@hiwot.braids',
     featured: true,
@@ -89,8 +89,8 @@ export const stylists: Stylist[] = [
     },
     daysOff: [],
     portfolio: [
-      'https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=600&q=80',
-      'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1785456411888-c2e842552820?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1585556282289-d4d5a7967936?auto=format&fit=crop&w=600&q=80',
     ],
     instagram: '@meron.colorist',
     featured: true,
@@ -121,7 +121,7 @@ export const stylists: Stylist[] = [
     },
     daysOff: [],
     portfolio: [
-      'https://images.unsplash.com/photo-1584297091622-af8e5bd80b13?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1652118856074-fae1150da58b?auto=format&fit=crop&w=600&q=80',
     ],
     featured: true,
   },
@@ -151,7 +151,7 @@ export const stylists: Stylist[] = [
     },
     daysOff: [],
     portfolio: [
-      'https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1787616291784-0de8970e3ad4?auto=format&fit=crop&w=600&q=80',
     ],
     featured: false,
   },
@@ -181,7 +181,7 @@ export const stylists: Stylist[] = [
     },
     daysOff: [],
     portfolio: [
-      'https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1702236240794-58dc4c6895e5?auto=format&fit=crop&w=600&q=80',
     ],
     featured: false,
   },
